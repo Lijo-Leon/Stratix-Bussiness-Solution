@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import 'lenis/dist/lenis.css';
+
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  overscroll-behavior: none;
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('/fonts/ClashDisplay-Variable.ttf') format('truetype');
+  font-weight: 100 700;
+}
+
+/* Create a Tailwind class */
+@layer utilities {
+  .font0 {
+    font-family: 'MyFont', sans-serif;
+  }
+}
+
+
+
+.font1 {
+  font-family: "Open Sans", sans-serif;
+}
+
+.font2 {
+  font-family: "Poppins", sans-serif;
+}
+
+.font3{
+    font-family: "Quicksand", sans-serif;
+}
+
+.font4 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.font5 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.font6 {
+  font-family: "Qwitcher Grypen", cursive;
+}
+
+.font7 {
+  font-family: "Moon Dance", cursive;
+}
+
+
+.font8 {
+  font-family: "Mrs Saint Delafield", cursive;
+}
+
+
+
+.sub-head::before{
+  content: " ";
+  display: block;
+  width: 80px;
+  height: 2px;
+  background-color: #768779;
+  border-radius: 20px;
+}
+
+.test-one,
+.test-two{
+  animation: fade 8s ease-in-out infinite;
+}
+
+.test-one {
+  animation-delay: 0s;
+}
+
+.test-two {
+  animation-delay: -4s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
